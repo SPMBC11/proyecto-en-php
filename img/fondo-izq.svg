@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 800" width="120" height="800" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f3f6f8"/>
+      <stop offset="100%" stop-color="#dfe6ed"/>
+    </linearGradient>
+    <pattern id="waves" x="0" y="0" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M0 60 Q30 40 60 60 T120 60" fill="none" stroke="#b6c7d8" stroke-width="8" opacity="0.3"/>
+      <path d="M0 90 Q30 70 60 90 T120 90" fill="none" stroke="#9fb3c7" stroke-width="6" opacity="0.25"/>
+    </pattern>
+  </defs>
+  <rect width="120" height="800" fill="url(#grad)"/>
+  <rect width="120" height="800" fill="url(#waves)"/>
+</svg>

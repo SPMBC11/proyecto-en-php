@@ -1,0 +1,258 @@
+@font-face {
+font-family: externa;
+font-style: normal;
+font-weight: normal;
+src: url('../img/MyriadWebPro-Condensed.ttf');
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Trebuchet MS', tahoma;
+}
+
+body {
+background: url('../img/fondo-izq.svg') repeat-y,
+			url('../img/fondo-der.svg') right repeat-y;
+margin: auto 60px;
+color: #000;
+}
+
+/* HEADER */
+
+header {
+position: relative;
+height: 230px;
+overflow: hidden;
+}
+
+#banner-ppal {
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+}
+
+#logo-ppal {
+position: absolute;
+left: 40px;
+top: 20px;
+width: 220px;
+display: none;
+}
+
+/* NAV */
+
+nav {
+position: absolute;
+top: 32px;
+left: 50%;
+transform: translateX(-50%);
+height: 130px;
+display: flex;
+justify-content: center;
+gap: 16px;
+align-items: flex-start;
+z-index: 10;
+}
+
+nav a {
+text-decoration: none;
+}
+
+nav div.bot_navegacion {
+height: 88px;
+width: 118px;
+margin-top: 0;
+float: none;
+border-radius: 0 0 10px 10px;
+cursor: pointer;
+transition: height .4s;
+transform: rotate(-10deg) translateY(-4px);
+box-shadow: 0 2px 10px rgba(0,0,0,.25);
+}
+
+nav div.bot_navegacion:hover {
+height: 100px;
+}
+
+#boton1 { background: rgba(0,200,0,.5); }
+#boton2 { background: rgba(0,100,155,.5); }
+#boton3 { background: rgba(0,200,0,.5); }
+#boton4 { background: rgba(0,100,155,.5); }
+
+nav img.icon {
+display: block;
+background: rgba(255,255,255,.3);
+margin: auto;
+margin-top: 10px;
+padding: 5px;
+border: 1px solid rgba(0,0,0,.3);
+border-radius: 50%;
+box-shadow: 0 0 0 20px rgba(255,255,255,0);
+transition: box-shadow .2s;
+ width: 48px;
+ height: 48px;
+}
+
+nav div.bot_navegacion:hover img {
+box-shadow: 0 0 0 0 rgba(255,255,255,.5);
+}
+
+nav p.menutxt {
+color: black;
+opacity: .7;
+margin: auto;
+display: block;
+text-align: center;
+font-weight: bold;
+font-family: externa, 'Trebuchet MS', tahoma;
+transition: padding .4s;
+}
+
+nav div.bot_navegacion:hover p {
+padding-top: 10px;
+}
+
+h1, h2, h3 {
+font-family: externa, 'Trebuchet MS', tahoma;
+}
+
+h1 {
+font-size: 2.2em;
+margin-top: 50px;
+margin-bottom: 25px;
+text-align: center;
+}
+
+h2 {
+font-size: 1.6em;
+text-align: center;
+}
+
+a {
+text-decoration: none;
+}
+
+p {
+margin-top: 10px;
+margin-bottom: 10px;
+text-align: justify;
+}
+
+ul {
+margin-left: 25px;
+}
+
+main#contenedor {
+width: 100%;
+overflow: hidden;
+margin-top: 30px;
+}
+
+aside {
+background: url('https://skinait.com/ejemplos/taller_html5/fondo_div400x300.png');
+width: 360px;
+height: 260px;
+color: rgba(255,255,255,.7);
+float: right;
+margin: 0 0 15px 15px;
+padding: 20px;
+font-weight: bold;
+}
+
+aside div.texto {
+font-family: externa;
+}
+
+aside div.destacado {
+margin-top: 10px;
+text-align: center;
+font-family: externa;
+}
+
+aside li {
+font-family: externa;
+font-size: .9em;
+}
+
+article {
+max-width: 900px;
+margin: auto;
+}
+
+address {
+border-top: 3px solid #999999;
+margin: 50px auto 20px auto;
+text-align: center;
+font-size: 1.2em;
+font-family: externa, 'Trebuchet MS', tahoma;
+}
+
+section.derechos {
+font-size: .7em;
+font-family: tahoma;
+margin: auto;
+text-align: center;
+}
+
+section.autor {
+width: 204px;
+border: 3px solid #999999;
+border-radius: 10px;
+padding: 5px 10px 5px 10px;
+margin: auto;
+margin-bottom: 10px;
+margin-top: 40px;
+margin-right: 50px;
+font-size: .7em;
+font-family: tahoma;
+vertical-align: middle;
+text-align: center;
+}
+
+section.autor div {
+display: inline-block;
+}
+
+section.autor div.cont_texto {
+width: 140px;
+text-align: center;
+}
+
+section.autor div.cont_imagen {
+width: 60px;
+}
+
+footer {
+margin-top: 40px;
+}
+
+@media screen and (max-width: 1000px) {
+	#logo-ppal { display: inline; }
+	#banner-ppal { display: none; }
+
+	nav {
+		position: fixed;
+		top: 8px;
+		left: 50%;
+		transform: translateX(-50%);
+		justify-content: center;
+		padding: 10px 0;
+		background: rgba(255,255,255,.9);
+	}
+
+	aside {
+		background: url('http://www.uribetorres.com/img/fondo_div400x300.png');
+		background-size: 100% 100%;
+		width: 255px;
+		height: 180px;
+		font-size: .8em;
+		font-family: externa;
+	}
+
+	aside div.texto { font-family: externa; }
+	aside div.destacado { font-family: externa; }
+	aside li { font-family: externa; font-size: .8em; }
+}
